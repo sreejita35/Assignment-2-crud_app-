@@ -1,0 +1,287 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: #fff;
+    padding: 12px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    color: #555;
+    font-size: 20px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #000;
+    font-weight: bold;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 780px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead tr {
+    background-color: #f8f8f8;
+}
+
+th, td {
+    padding: 13px 15px;
+    text-align: left;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    font-weight: bold;
+    color: #444;
+    font-size: 18px;
+}
+
+tbody tr:hover {
+    background-color: #fafafa;
+}
+
+.profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.actions {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.btn {
+    padding: 5px 12px;
+    border-radius: 3px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    color: #fff;
+    display: inline-block;
+}
+
+.btn-view   { background-color: #007bff; }
+.btn-edit   { background-color: #ffc107; color: #fff; }
+.btn-delete { background-color: #dc3545; }
+
+.btn-view:hover   { background-color: #0056b3; }
+.btn-edit:hover   { background-color: #e0a800; }
+.btn-delete:hover { background-color: #c82333; }
+
+/* ===== FORM ===== */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 20px;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #007bff;
+}
+
+.form-group input[type="file"] {
+    font-size: 18px;
+}
+
+/* .quill-editor {
+    height: 120px;
+    background: #fff;
+} */
+
+.btn-submit {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 9px 28px;
+    border-radius: 3px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+.btn-cancel {
+    display: inline-block;
+    margin-left: 12px;
+    color: #555;
+    font-size: 18px;
+    padding: 9px 0;
+}
+
+.btn-cancel:hover {
+    color: #000;
+}
+
+.alert {
+    padding: 10px 14px;
+    border-radius: 3px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.alert-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* ===== VIEW USER PAGE ===== */
+.profile-card {
+    padding: 15px 20px;
+}
+
+.profile-label {
+    font-size: 24px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-img-large {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info h3 {
+    font-size: 20px;
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.profile-email {
+    color: #007bff;
+    font-size: 18px;
+}
+
+/* ===== TABS ===== */
+.tab-card {
+    padding: 0;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #ddd;
+    padding: 0 15px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 12px 16px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #555;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+}
+
+.tab-btn.active {
+    color: #000;
+    border-bottom: 2px solid #333;
+    font-weight: bold;
+}
+
+.tab-btn:hover {
+    color: #000;
+}
+
+.tab-content {
+    display: none;
+    padding: 18px 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    min-height: 80px;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.empty-text {
+    color: #888;
+    font-style: italic;
+}
